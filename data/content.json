@@ -1,0 +1,313 @@
+{
+  "site": {
+    "name": "Arhaana Pudke",
+    "brand": "arhaana.",
+    "title": "Arhaana Pudke | AI & Machine Learning Engineer",
+    "description": "Arhaana Pudke is a Computer Science Engineer pursuing an MSc in Artificial Intelligence at Eötvös Loránd University. Explore her work in machine learning, data science, NLP and AI-powered applications.",
+    "url": "https://www.arhaanapudke.com",
+    "locale": "en_US",
+    "email": "arhaanapudke@gmail.com",
+    "location": "Budapest, Hungary",
+    "availability": "Open to relevant AI, machine learning and software engineering opportunities",
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/arhaana-pudke-7895b0310",
+      "github": "https://github.com/Arhaana"
+    }
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Experience",
+      "href": "#experience"
+    },
+    {
+      "label": "Research",
+      "href": "#research"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "HELLO, I'M ARHAANA PUDKE",
+    "headline": "Building intelligent solutions through",
+    "highlight": "code, data & AI.",
+    "description": "Computer Science Engineer and aspiring AI & Machine Learning Engineer, currently pursuing an MSc in Artificial Intelligence at Eötvös Loránd University (ELTE), Budapest.",
+    "primaryCta": {
+      "label": "Explore My Work",
+      "href": "#projects"
+    },
+    "secondaryCta": {
+      "label": "Get in Touch",
+      "href": "#contact"
+    },
+    "tags": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Science",
+      "NLP"
+    ]
+  },
+  "about": {
+    "eyebrow": "A LITTLE ABOUT ME",
+    "title": "Curiosity-driven. Research-minded. Built to solve problems.",
+    "paragraphs": [
+      "I am a Computer Science Engineer with hands-on experience in machine learning, data analytics and AI system development. I enjoy building data-driven solutions that transform complex datasets into actionable insights.",
+      "My work spans machine learning models for healthcare data analysis, financial forecasting and AI-powered educational platforms using large language models. I am particularly interested in the intersection of applied AI, research and software engineering."
+    ],
+    "facts": [
+      {
+        "label": "Currently",
+        "value": "MSc Artificial Intelligence"
+      },
+      {
+        "label": "University",
+        "value": "Eötvös Loránd University"
+      },
+      {
+        "label": "Based in",
+        "value": "Budapest, Hungary"
+      },
+      {
+        "label": "Focus",
+        "value": "AI / ML / Data Science"
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": "WHAT I WORK WITH",
+    "title": "Technical toolkit",
+    "groups": [
+      {
+        "name": "Programming",
+        "items": [
+          "Python",
+          "Java",
+          "SQL",
+          "JavaScript",
+          "TypeScript"
+        ]
+      },
+      {
+        "name": "AI & Machine Learning",
+        "items": [
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch",
+          "XGBoost",
+          "NLP",
+          "Generative AI"
+        ]
+      },
+      {
+        "name": "Data & Analytics",
+        "items": [
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+          "Seaborn",
+          "Power BI",
+          "Excel"
+        ]
+      },
+      {
+        "name": "Web Development",
+        "items": [
+          "React",
+          "Django",
+          "REST APIs",
+          "HTML",
+          "CSS",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "name": "Tools & Platforms",
+        "items": [
+          "Git",
+          "Jupyter",
+          "Google Colab",
+          "Linux",
+          "AWS Cloud"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK",
+    "title": "Projects that turn ideas into applications",
+    "items": [
+      {
+        "id": "ai-edutech-platform",
+        "name": "AI EduTech Platform",
+        "subtitle": "Personalized AI-generated learning system",
+        "description": "An AI-powered educational platform that generates learning content based on user-selected topics and learning preferences, integrating Google Gemini API responses into structured learning modules.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Google Gemini API",
+          "Vite"
+        ],
+        "category": "Generative AI",
+        "link": "",
+        "image": "/images/project-edutech.webp",
+        "imageAlt": "Abstract violet and cyan AI learning platform project artwork"
+      },
+      {
+        "id": "migraine-detection",
+        "name": "Migraine Detection System",
+        "subtitle": "Machine learning for health data analysis",
+        "description": "A classification project using health-related data, with preprocessing, feature extraction, exploratory analysis and model evaluation using accuracy, precision, recall and confusion matrices.",
+        "technologies": [
+          "Python",
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "Logistic Regression",
+          "Random Forest"
+        ],
+        "category": "Machine Learning",
+        "link": "https://github.com/Arhaana/Migraine_detector",
+        "image": "/images/project-migraine.webp",
+        "imageAlt": "Abstract data visualization artwork representing healthcare machine learning"
+      },
+      {
+        "id": "tesla-stock-prediction",
+        "name": "Tesla Stock Price Prediction",
+        "subtitle": "Predictive modelling with financial time series",
+        "description": "A data science project exploring stock price direction using historical financial data, feature engineering, classification models and ROC-AUC evaluation.",
+        "technologies": [
+          "Python",
+          "Pandas",
+          "Scikit-learn",
+          "SVM",
+          "XGBoost",
+          "Matplotlib"
+        ],
+        "category": "Data Science",
+        "link": "",
+        "image": "/images/project-finance.webp",
+        "imageAlt": "Abstract financial chart artwork in the Midnight AI colour palette"
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "LEARNING BY BUILDING",
+    "title": "Experience",
+    "items": [
+      {
+        "role": "Virtual Intern",
+        "organization": "SmartBridge · ServiceNow University & AICTE",
+        "period": "February 2026 – June 2026",
+        "location": "Bengaluru, India",
+        "details": [
+          "Completed a virtual internship focused on the ServiceNow platform and enterprise workflow automation.",
+          "Explored ServiceNow Administration Fundamentals, Agentic AI, Flow Designer, Automated Test Framework and Reporting.",
+          "Developed an understanding of enterprise IT service management and low-code application development."
+        ]
+      },
+      {
+        "role": "AI Intern – TechSaksham",
+        "organization": "Edunet Foundation · Microsoft & SAP Initiative",
+        "period": "February 2025 – April 2025",
+        "location": "India",
+        "details": [
+          "Worked on machine learning and AI applications through technical sessions and industry mentorship.",
+          "Developed an AI-based project involving data preprocessing, model development and evaluation using Python.",
+          "Practised machine learning workflows including problem formulation, methodology design, implementation and reporting."
+        ]
+      },
+      {
+        "role": "Data Science Virtual Experience",
+        "organization": "British Airways · Forage",
+        "period": "2025",
+        "location": "Virtual",
+        "details": [
+          "Analysed customer review data and built a predictive model to understand buying behaviour."
+        ]
+      },
+      {
+        "role": "Software Engineering Virtual Experience",
+        "organization": "Goldman Sachs · Forage",
+        "period": "2025",
+        "location": "Virtual",
+        "details": [
+          "Analysed cybersecurity systems, identified weaknesses in password hashing methods and prepared a technical memo recommending security improvements."
+        ]
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "RESEARCH & PUBLICATIONS",
+    "title": "Exploring AI beyond implementation",
+    "items": [
+      {
+        "title": "AI EduTech Platform: Revolutionizing Education Through Personalized AI-Generated Learning Content",
+        "publication": "Journal of Emerging Trends and Novel Research (JETNR)",
+        "details": "Volume 3, Issue 5 · May 2025 · Pages 1–11",
+        "role": "Co-author",
+        "summary": "Research focused on AI-driven personalised education systems using transformer models."
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "ACADEMIC BACKGROUND",
+    "title": "Education",
+    "items": [
+      {
+        "degree": "Master's Degree, Artificial Intelligence",
+        "institution": "Eötvös Loránd University",
+        "period": "September 2026 – Present",
+        "location": "Budapest, Hungary"
+      },
+      {
+        "degree": "B.Tech, Computer Science and Engineering",
+        "institution": "Dayananda Sagar University",
+        "period": "October 2021 – July 2025",
+        "location": "Bengaluru, India"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "LET'S CONNECT",
+    "title": "Have a project or opportunity in mind?",
+    "description": "I am interested in connecting with people working across AI, machine learning, data science and software engineering.",
+    "cta": "Say hello",
+    "emailSubject": "Hello Arhaana — let's connect"
+  },
+  "footer": {
+    "copyright": "© 2026 Arhaana Pudke. Built with curiosity and code.",
+    "backToTop": "Back to top"
+  },
+  "ui": {
+    "downloadCv": "Download CV",
+    "mobileMenuOpen": "Open navigation",
+    "mobileMenuClose": "Close navigation",
+    "scrollPrompt": "SCROLL TO EXPLORE",
+    "githubLink": "View on GitHub",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn",
+    "backToTop": "Back to top",
+    "skipToContent": "Skip to content",
+    "homeAriaLabel": "Arhaana Pudke home",
+    "menuAriaLabel": "Toggle navigation",
+    "projectLinkAriaLabel": "Open project repository"
+  }
+}
